@@ -1,0 +1,78 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 2em;
+}
+
+.container {
+    max-width: 700px;
+    margin: auto;
+}
+
+h1, h2 {
+    margin-bottom: 2em;
+    text-align: center;
+    color: #333;
+}
+
+.formulario {
+    background-color: white;
+    padding: 2em;
+    margin: 2em;
+    border-radius: 10px;
+    margin-bottom: 30px;
+    box-shadow: 0px 0px 10px rgba(0,0,0,0.1);
+}
+
+label {
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background-color: #d60000;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background-color: #a80000;
+}
+
+#patio {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.carro {
+    background-color: white;
+    border: 2px solid #d60000;
+    border-radius: 10px;
+    padding: 15px;
+    width: 200px;
+    cursor: pointer;
+    transition: 0.3s;
+    box-shadow: 0px 0px 8px rgba(0,0,0,0.1);
+}
+
+.carro:hover {
+    transform: scale(1.05);
+}
